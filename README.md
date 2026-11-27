@@ -22,7 +22,7 @@ Stack: Laravel 12/13 · Blade · Tailwind CSS v4 · Alpine.js 3.
 
 ```bash
 composer config repositories.ui-kit vcs https://github.com/korwlik23/laravel-ui-kit
-composer require korwlik23/laravel-ui-kit:^0.1
+composer require korwlik23/laravel-ui-kit:^0.2
 ```
 
 The service provider is auto-discovered.
