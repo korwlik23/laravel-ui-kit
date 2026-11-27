@@ -7,6 +7,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Added
 - `ui-kit.badge.variants` config: app-defined `<x-ui.badge>` variants (e.g. subscription plans).
+- `active` prop on `<x-ui.dropdown-menu-item>` (highlight + `aria-current`).
 
 ## [0.1.0] — 2026-11-28
 

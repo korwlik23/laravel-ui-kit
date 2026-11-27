@@ -161,4 +161,14 @@ class LayoutsTest extends TestCase
         $this->assertStringContainsString('bg-current', $html); // unknown to $dotColors → default dot colour
         $this->assertStringContainsString('bg-primary', Blade::render('<x-ui.badge variant="nope">x</x-ui.badge>'));
     }
+
+    public function test_dropdown_menu_item_marks_the_active_choice(): void
+    {
+        $active = Blade::render('<x-ui.dropdown-menu-item href="/a" :active="true">A</x-ui.dropdown-menu-item>');
+        $plain = Blade::render('<x-ui.dropdown-menu-item href="/b">B</x-ui.dropdown-menu-item>');
+
+        $this->assertStringContainsString('aria-current="true"', $active);
+        $this->assertStringContainsString('bg-accent font-medium', $active);
+        $this->assertStringNotContainsString('aria-current', $plain);
+    }
 }
