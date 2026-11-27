@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format follows
 ## [Unreleased]
 
 ### Added
+- `ui-kit.badge.variants` config: app-defined `<x-ui.badge>` variants (e.g. subscription plans).
+
+## [0.1.0] — 2026-11-28
+
+### Added
 - Components extracted from laravel-starter (shadcn/ui port, 172 `x-ui.*` components) plus
   `x-icon`, `x-page-loader`, `x-sidebar-link`, `x-sidebar-group`.
 - `ui-kit::layouts.base`, `ui-kit::layouts.app` and `ui-kit::layouts.public` shells with sections for

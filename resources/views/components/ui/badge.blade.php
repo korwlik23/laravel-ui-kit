@@ -35,6 +35,8 @@
         'warning' => 'bg-warning',
         'info' => 'bg-info',
     ];
+    // App-specific variants (e.g. subscription plans) from config('ui-kit.badge.variants'): name => classes.
+    $variants = array_merge($variants, config('ui-kit.badge.variants', []));
     $class = 'inline-flex w-fit shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-md border font-medium ' . ($sizes[$size] ?? $sizes['sm']) . ' ' . ($variants[$variant] ?? $variants['default']);
 @endphp
 

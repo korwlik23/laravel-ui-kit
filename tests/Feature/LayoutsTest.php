@@ -150,4 +150,15 @@ class LayoutsTest extends TestCase
         $this->assertStringContainsString('<path d="M2 2h4"/>', $html);
         $this->assertStringContainsString('data-sidebar-group="m"', $html);
     }
+
+    public function test_badge_accepts_app_defined_variants_from_config(): void
+    {
+        config(['ui-kit.badge.variants' => ['plan-pro' => 'bg-violet-600 text-white']]);
+
+        $html = Blade::render('<x-ui.badge variant="plan-pro" :dot="true">Pro</x-ui.badge>');
+
+        $this->assertStringContainsString('bg-violet-600 text-white', $html);
+        $this->assertStringContainsString('bg-current', $html); // unknown to $dotColors → default dot colour
+        $this->assertStringContainsString('bg-primary', Blade::render('<x-ui.badge variant="nope">x</x-ui.badge>'));
+    }
 }

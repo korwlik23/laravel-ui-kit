@@ -35,6 +35,12 @@ return [
     // POST target of the logout button in the top bar; null hides the button.
     'logout_url' => '/logout',
 
+    'badge' => [
+        // Extra <x-ui.badge variant="..."> styles, name => Tailwind classes. Tailwind finds the
+        // class names because it scans the app's config/ directory.
+        'variants' => [],
+    ],
+
     'table' => [
         // Default for <x-ui.table :mobile-cards>: stack rows as label/value cards below 640px.
         'mobile_cards' => false,
